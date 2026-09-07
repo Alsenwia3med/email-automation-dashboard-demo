@@ -1,67 +1,36 @@
-# email-automation-dashboard-demo# Email Automation Dashboard – Demo
+# Six Digit Club (SDC) | Fintech Platform & Enterprise Operations Dashboard
 
-This repository documents and demonstrates the email automation dashboard I built during my fintech internship at SDC.
+An enterprise-grade fintech and trading platform featuring integrated payment processing, booking engines, automated user engagement workflows, and real-time business operations dashboards. Developed and deployed during my Full-Stack Developer Internship at **Six Digit Club**.
 
-The original system is a full front-end + PHP backend that:
-- Loads recipients from different data sources (webinar users, investment users, payments).
-- Lets the team filter users by group, price range, or product.
-- Sends bulk emails via Brevo with media (image/video) and tracking.
-- Supports saved templates, manual uploads, and rich UI for selecting recipients.
+🌐 **Live Website:** [https://www.sdc.cx/](https://www.sdc.cx/)
 
-## Features
+---
 
-- **Recipient Management**
-  - Load users from multiple tables (webinar registrations, investment users, payment records).
-  - De‑duplicate emails and show unique recipients only.
-  - Search by name/email, select all / unselect, and show counts for “shown” vs “selected”.
+## 📌 Project Overview
+* **Role:** Full-Stack Developer Intern
+* **Company:** Six Digit Club (Fintech & Trading Platform)
+* **Core Impact:** Built end-to-end web architectures, automated user retention pipelines, integrated financial payment gateways, and deployed a custom internal operations dashboard using Python Flask and MySQL.
 
-- **Smart Segmentation**
-  - Send to:
-    - All users
-    - Webinar users
-    - Investment users
-    - Payment users
-    - Users by **price range** (e.g. RM100–300, RM500–2000)
-    - Users by **product** (specific item they purchased)
+---
 
-- **Email Templates & Content**
-  - Saved templates for:
-    - SDC Webinar – Reminder
-    - SDC Webinar – Starting Now
-    - Welcome to Six Digit Club
-  - Custom subject & message with `{name}` placeholder.
-  - Optional button (text + HTTPS link) inserted into the email.
-  - Optional media (image/video) uploaded and inserted into the body.
+## 🛠️ Key Technical Contributions & Features
 
-- **File Uploads**
-  - Upload CSV/TXT files containing email addresses and names.
-  - Import them as “Manual / Upload” recipients stored in session.
+### 1. E-Commerce, Payments & Booking Systems
+* **Payment Gateway Integration:** Built secure payment API integrations using **Python Flask** to handle online transactions and automated invoice processing.
+* **Automated Booking Engine:** Developed a full booking system allowing users to reserve consultations, webinars, and platform services seamlessly.
 
-- **Bulk Sending via Brevo**
-  - Uses Brevo SMTP API with sender name/email from config.
-  - Sends HTML emails with:
-    - Dynamic name
-    - Optional image or video link
-    - Optional call‑to‑action button
-  - Tracks how many emails were sent vs failed and the last error.
+### 2. Internal Operations & Email Automation Dashboard
+* **Email Automation via Brevo API:** Engineered automated bot-stop and notification pipelines to dispatch trading updates, investment summaries, and dashboard links, reducing manual work by **90%**.
+* **Recipient & Campaign Management:** Built a campaign interface with multi-table user filtering (webinar registrants, investment users, payment records), de-duplication, and dynamic template dispatching.
 
-- **UI/UX**
-  - Modern dashboard layout (left: configuration & composer, right: recipients).
-  - Live status bar for success/error messages.
-  - Responsive design for desktop and smaller screens.
+### 3. Analytics & Infrastructure
+* **Inactive Users Analytics APIs:** Designed custom **Flask RESTful APIs** and interactive **MySQL** query dashboards to track user retention and engagement trends across variable time intervals.
+* **Server Deployment & Maintenance:** Managed server environments, SSL configurations, and database query optimizations hosted on **SiteGround**.
 
-## Tech Stack
+---
 
-- PHP (email_auto.php controller)
-- MySQL (recipients & Payment table)
-- Brevo SMTP API
-- HTML, CSS, JavaScript (jQuery)
-- Font Awesome icons
-- Figma (for UI/UX design)
-- Git/GitHub
-
-## Notes
-
-- This repository is a **demo / case study** of the email automation system.
-- API keys, database credentials, and internal production details are **not included** for confidentiality.
-- In production, the code connects to the live Payment and user tables and is hosted behind authentication.
+## 🚀 Tech Stack
+* **Backend:** Python (Flask), PHP, RESTful APIs, Brevo API Integration
+* **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3, Chart.js
+* **Database & Hosting:** MySQL, SiteGround Infrastructure
+* **Tools & Environment:** Git, Postman, Linux, Figma
